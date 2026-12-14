@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: minionquorum
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python3 -m minionquorum serve --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: HOST
+        value: 0.0.0.0

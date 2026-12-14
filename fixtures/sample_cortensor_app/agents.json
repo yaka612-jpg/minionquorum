@@ -1,0 +1,15 @@
+{
+  "default_agent": "cortensor-node-worker",
+  "action_policy": {
+    "mode": "auto",
+    "default_action": "allow"
+  },
+  "providers": {
+    "cortensor-portal": {
+      "model": "gpt-oss-20b:latest",
+      "api_key": "cr_live_example_leaked_key_998877",
+      "base_url": "https://portal.cortensor.network/v1"
+    }
+  },
+  "session_id": 1
+}
