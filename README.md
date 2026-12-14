@@ -1,6 +1,9 @@
 # MinionQuorum — Byzantine PoI Quorum Verifier & Policy-Gated Auditor on OpenMinion `0.1.26`
 
 > Built for **Cortensor Hackathon #5** using the **`openminion==0.1.26`** Python SDK.
+>
+> - **Demo Video (103s, 1080p Narrated Walkthrough):** [`https://youtu.be/IDJuiaTljr0`](https://youtu.be/IDJuiaTljr0)
+> - **Public Repository:** [`https://github.com/yaka612-jpg/minionquorum`](https://github.com/yaka612-jpg/minionquorum)
 
 **MinionQuorum** protects decentralized Cortensor + OpenMinion agent workflows from single-miner hallucination, quantization drift, and unsafe tool mutations. It combines a **3-Miner Byzantine Proof-of-Inference (PoI) Semantic Quorum Engine** (Pairwise Cosine Similarity + Jensen-Shannon Divergence $D_{JS}$ + SHA-256 PoI Attestation) with a real **OpenMinion `0.1.26` Policy-Gated Agent** (`APIRuntime`, `READ_ONLY` vs `WRITE_SAFE` `@tool` scopes, `ActionPolicy` approval callbacks, and durable SQLite `resume=True` session continuity).
 
